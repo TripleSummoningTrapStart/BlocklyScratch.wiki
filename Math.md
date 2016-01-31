@@ -1,16 +1,16 @@
 Page currently in development.
 
 #Math
-
-##Random Fraction
-##Random Integer
-##Numeric Value
-##Math Operators
-##Change Value by
-##Remainder
-##Special Values
-##Constrain Number
+##Number
+##Arithmetic Operators
+##Special Arithmetic Operators
 ##Trigonometry
-##List Operators
-##Special Math Operators
+##Special Values
+##Check Value
+##Change *Variable* By
 ##Round
+##List Operators
+##Remainder
+##Constrain 
+##Random Integer
+##Random Fraction
