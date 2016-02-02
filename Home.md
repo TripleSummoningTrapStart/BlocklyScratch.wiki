@@ -2,9 +2,10 @@
 
 BlocklyScratch is a program developed using Google's [Blockly](https://github.com/google/blockly) to implement [MIT's Scratch](https://scratch.mit.edu/) in an open source environment as part of a senior project at Kansas State University's CIS 642/643 courses.
 
-A summary of the default Blockly blocks can be found [here](https://github.com/google/blockly/wiki).
-In addition to default blocks used in Blockly, BlocklyScratch has implemented the following blocks:
-* [Logic](https://github.com/TripleSummoningTrapStart/BlocklyScratch/wiki/Logic)
-* [Math](https://github.com/TripleSummoningTrapStart/BlocklyScratch/wiki/Math)
-* [Events](https://github.com/TripleSummoningTrapStart/BlocklyScratch/wiki/Events)
-* [Motion](https://github.com/TripleSummoningTrapStart/BlocklyScratch/wiki/Motion)
+Most of the added code for BlocklyScratch is added in the [resources](https://github.com/TripleSummoningTrapStart/BlocklyScratch/tree/master/resources/assets/js) folder of the project.  More information on different implementation aspects of BlocklyScratch can be found:
+* [Blocks](https://github.com/TripleSummoningTrapStart/BlocklyScratch/wiki/Blocks)
+* Code Parsing
+* Sprite Interactions and SnapSVG
+* XML code download and upload
+* Interpreter Functions
+* Loop Functions
