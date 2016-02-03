@@ -15,12 +15,17 @@ The when this sprite clicked blocked is only activated when that particular spri
 ![](https://github.com/TripleSummoningTrapStart/BlocklyScratch/blob/master/resources/block-images/Events/whenKeyClicked.png)
 
 The code underneath this "hat" block executes after a particular button on the keyboard is pushed.  Valid possible key presses for this "hat" block to be activated is any letter a through z, number 0 to 9, the space bar, up arrow, down arrow, left arrow or right arrow.  One special case is to have the code under this block to execute whenever any key is pushed on the keyboard with the "any" option in the drop-down menu.
+
 ##When Value is Blocks
 ###When *Value* Greater Than *Numeric Value*
 ![](https://github.com/TripleSummoningTrapStart/BlocklyScratch/blob/master/resources/block-images/Events/whenXGreaterThan.png)
+
+The When *Value* Greater Than *Numeric Value* is a "hat" block which is only activated once a certain value (loudness, time, or video motion) is above a certain numerical value.  Once activated the code below this block will execute.
 ###When Backdrop Switches to *Backdrop*
 ![](https://github.com/TripleSummoningTrapStart/BlocklyScratch/blob/master/resources/block-images/Events/whenBackdropSwitches.png)
-##When message Received or Broadcasted Blocks
+
+The when backdrop switches to *backdrop* block is a "hat" block that activates when the backdrop for a program changes to a particular backdrop, as set by user using the drop down menu on the block.   Once activated the code below this block will execute.
+##When message Received or Broadcast Blocks
 ###When I Receive Message
 ![](https://github.com/TripleSummoningTrapStart/BlocklyScratch/blob/master/resources/block-images/Events/whenMessageRecieved.png)
 ###Broadcast Message
