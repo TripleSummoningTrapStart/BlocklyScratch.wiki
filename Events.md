@@ -4,15 +4,23 @@ Page currently in development.
 The event blocks on BlocklyScratch mimic those found in [Scratch](https://scratch.mit.edu/).  An event block with no top connection and a curved top is considered to be a "hat" block.  Only blocks that are connected underneath a "hat" block in a program will be executed.   When they are executed depends on the particular event block and when it is activated.
 ##When Clicked/Pressed Blocks
 ###When Run Clicked
+![](https://github.com/TripleSummoningTrapStart/BlocklyScratch/blob/master/resources/block-images/Events/whenRunClicked.png)
+
 The when run clicked block is only activated when the run button is pushed.  Code that is underneath of the the run block is not ran until the program has begun to run (when run clicked), none of the other "hat" blocks in the program will work until the program is running.
 ###When This Sprite Clicked
-###When Key Pressed
+![](https://github.com/TripleSummoningTrapStart/BlocklyScratch/blob/master/resources/block-images/Events/whenSpriteClicked.png)
 
+###When Key Pressed
+![](https://github.com/TripleSummoningTrapStart/BlocklyScratch/blob/master/resources/block-images/Events/whenKeyClicked.png)
 ##When Value is Blocks
 ###When *Value* Greater Than *Numeric Value*
+![](https://github.com/TripleSummoningTrapStart/BlocklyScratch/blob/master/resources/block-images/Events/whenXGreaterThan.png)
 ###When Backdrop Switches to *Backdrop*
-
+![](https://github.com/TripleSummoningTrapStart/BlocklyScratch/blob/master/resources/block-images/Events/whenBackdropSwitches.png)
 ##When message Received or Broadcasted Blocks
 ###When I Receive Message
+![](https://github.com/TripleSummoningTrapStart/BlocklyScratch/blob/master/resources/block-images/Events/whenMessageRecieved.png)
 ###Broadcast Message
+![](https://github.com/TripleSummoningTrapStart/BlocklyScratch/blob/master/resources/block-images/Events/brodcastMessage.png)
 ###Broadcast Message and wait
+![](https://github.com/TripleSummoningTrapStart/BlocklyScratch/blob/master/resources/block-images/Events/brodcastMessageAndWait.png)
