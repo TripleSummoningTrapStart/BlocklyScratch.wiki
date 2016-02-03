@@ -12,8 +12,12 @@ Page is currently in development.
 ##Point Blocks
 ###Point in Direction Block
 ![](https://github.com/TripleSummoningTrapStart/BlocklyScratch/blob/master/resources/block-images/Motion/PointInDirection.png)
+
+The "Point in Direction" block takes the sprite and makes it face a specified number of degrees from the origin(straight out to the right).
 ###Point Towards Mouse Block
 ![](https://github.com/TripleSummoningTrapStart/BlocklyScratch/blob/master/resources/block-images/Motion/PointTowardMouse.png)
+
+The "point towards mouse" block takes the sprite and causes it to point in the direction of where the mouse is.
 ##Rotation Blocks
 ###Turn Clockwise Block
 ![](https://github.com/TripleSummoningTrapStart/BlocklyScratch/blob/master/resources/block-images/Motion/TurnClockwise.png)
