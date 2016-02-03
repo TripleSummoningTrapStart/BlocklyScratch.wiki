@@ -57,6 +57,7 @@ The round block takes a given number and rounds it to the closest whole value, o
 ![](https://github.com/TripleSummoningTrapStart/BlocklyScratch/blob/master/resources/block-images/Math/check_value_type1.png)
 
 The generic Check Value Type Block (shown above) checks if the value (inside connection) is either even, odd, a prime number, a whole number, a positive number, or a negative number and returns whether it is "True" or "False"(left side connection).
+
 ![](https://github.com/TripleSummoningTrapStart/BlocklyScratch/blob/master/resources/block-images/Math/check_value_type2.png)
 
 A special case of check value type is the divisible by check.  In this case the user enters 2 numbers, and the program checks if the first number is divisible by the second number.  If it is the block outputs True, otherwise the block outputs False.
