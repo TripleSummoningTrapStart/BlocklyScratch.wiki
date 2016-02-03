@@ -17,10 +17,16 @@ Page is currently in development.
 ##Rotation Blocks
 ###Turn Clockwise Block
 ![](https://github.com/TripleSummoningTrapStart/BlocklyScratch/blob/master/resources/block-images/Motion/TurnClockwise.png)
+
+The "turn clockwise" block turns the sprite a specified number of degrees in a clockwise direction.
 ###Turn Counter-Clockwise Block
 ![](https://github.com/TripleSummoningTrapStart/BlocklyScratch/blob/master/resources/block-images/Motion/TurnCounterClockwise.png)
+
+The "turn counter-clockwise" block turns the sprite a specified number of degrees in a counter-clockwise direction.
 ###Set rotation-style Block
 ![](https://github.com/TripleSummoningTrapStart/BlocklyScratch/blob/master/resources/block-images/Motion/SetRotation.png)
+
+The "set rotation-style" block allows for the object to either rotate left-right, all the way around, or not rotate at all.  By setting the rotating-style you allow the sprite to start rotating (unless "don't-rotate") is selected from drop down menu.
 ##Changing x and y Values Blocks
 ###Change x By Block
 ![](https://github.com/TripleSummoningTrapStart/BlocklyScratch/blob/master/resources/block-images/Motion/ChangeX.png)
