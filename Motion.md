@@ -1,14 +1,25 @@
-Page is currently in development.
 #Motion Blocks
 ##Move Steps Block
 ![](https://github.com/TripleSummoningTrapStart/BlocklyScratch/blob/master/resources/block-images/Motion/MoveXSteps.png)
+
+The "Move Steps Block" makes the sprite move a set number steps forward in whatever direction it is facing.
 ##If on edge bounce
 ![](https://github.com/TripleSummoningTrapStart/BlocklyScratch/blob/master/resources/block-images/Motion/OnEdgeBounce.png)
+
+The "If on edge bounce" block determines if the sprite is on the edge, and if it is, uses physics calculations to bounce it off the edge and head back into the sprite area.
 ##Go-To Blocks
 ###Go-To Mouse Block
 ![](https://github.com/TripleSummoningTrapStart/BlocklyScratch/blob/master/resources/block-images/Motion/GoToMouse.png)
+
+the "go-to mouse" block moves the sprite to where the mouse is located.
 ###Go-To X and Y Block
 ![](https://github.com/TripleSummoningTrapStart/BlocklyScratch/blob/master/resources/block-images/Motion/GoToXY.png)
+
+The "Go-To X and Y" block takes in a x and y value, and sets the x and y value of the sprite to match the input x and y, and moves the sprite to the new location.
+###Glide-To Block
+![](https://github.com/TripleSummoningTrapStart/BlocklyScratch/blob/master/resources/block-images/Motion/Glide.png)
+
+The "Glide-To" block takes in 3 inputs, the first is a time (t) in seconds, the last 2 are new x and y values in which to travel to.  Over the course of t seconds, the sprite will glide to the new location (x,y), stopping at the new location as the set amount of time expires.
 ##Point Blocks
 ###Point in Direction Block
 ![](https://github.com/TripleSummoningTrapStart/BlocklyScratch/blob/master/resources/block-images/Motion/PointInDirection.png)
