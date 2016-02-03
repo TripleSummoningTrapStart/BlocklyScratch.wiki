@@ -15,7 +15,7 @@ In addition to numerical values provided by the Number Block, this block allows 
 ###Arithmetic Operators
 ![](https://github.com/TripleSummoningTrapStart/BlocklyScratch/blob/master/resources/block-images/Arithmetic_Operators.png)
 
-
+The arithmetic operators blocks allows for the user to take 2 numbers and either, add (+), subtract (-), multiply (*) or divide (/) them.  With the arithmetic operator block you can also take a number to the power of another number.
 ###Special Arithmetic Operators
 ![](https://github.com/TripleSummoningTrapStart/BlocklyScratch/blob/master/resources/block-images/Special_Arithmetic_Operations.png)
 
@@ -23,28 +23,25 @@ In addition to numerical values provided by the Number Block, this block allows 
 ###Trigonometry
 ![](https://github.com/TripleSummoningTrapStart/BlocklyScratch/blob/master/resources/block-images/Trigonometry.png)
 
-
-
+The Trigonometry block calculates the given trig function (sin, cos, tan, asin, acos, atan), using a value added on to the right side of the block.  The units on the value block attached to right of trig function is assumed to be in degrees and calculations of the trig function are done with the assumption that the value block is degrees.
 ##Variable and List Operators
 ###Change Variable By
 ![](https://github.com/TripleSummoningTrapStart/BlocklyScratch/blob/master/resources/block-images/Change_item_by.png)
 
-
+The change variable by block allows for the user to change the value of any variable by a certian amount.  Within the block the user can also rename the variable, or add a new variable to manipulate.
 ###List Operators
 ![](https://github.com/TripleSummoningTrapStart/BlocklyScratch/blob/master/resources/block-images/list_operators.png)
 
-
-
+The list operators block takes a list(provided on the right of the block), and can then find the sum, min, max, average, median, modes, standard deviation, or find a random value from the given list.  The picture above first creates a new list titled "list_test" that repeats the "item" variable 30 times and then sets the "sum" variable to a list operator (default sum) on "list_test".
 ##Random Values
 ###Random Fraction
 ![](https://github.com/TripleSummoningTrapStart/BlocklyScratch/blob/master/resources/block-images/random_fraction.png)
 
-
+The random fraction block creates a random fraction using a random number generator and returns the value (left-side).
 ###Random Integer
 ![](https://github.com/TripleSummoningTrapStart/BlocklyScratch/blob/master/resources/block-images/Random_integer.png)
 
-
-
+The random integer blocks uses a random number generator to generate a random integer value between the 2 numbers provided by user (inserted into blank spaces of random integer block).
 ##Special Math
 ###Remainder
 ![](https://github.com/TripleSummoningTrapStart/BlocklyScratch/blob/master/resources/block-images/Remainder.png)
