@@ -1,5 +1,3 @@
-Page currently in development.
-
 #Math
 
 ##Values
@@ -19,7 +17,7 @@ The arithmetic operators blocks allows for the user to take 2 numbers and either
 ###Special Arithmetic Operators
 ![](https://github.com/TripleSummoningTrapStart/BlocklyScratch/blob/master/resources/block-images/Math/Special_Arithmetic_Operations.png)
 
-
+The special arithmetic values take one numeric value as input (right side connection) and can caclulate the square root, absolute (value), ln (natural log), log10 (log base 10), e^, or 10^ number and outputs the result(the left side connection).
 ###Trigonometry
 ![](https://github.com/TripleSummoningTrapStart/BlocklyScratch/blob/master/resources/block-images/Math/Trigonometry.png)
 
@@ -46,18 +44,19 @@ The random integer blocks uses a random number generator to generate a random in
 ###Remainder
 ![](https://github.com/TripleSummoningTrapStart/BlocklyScratch/blob/master/resources/block-images/Math/Remainder.png)
 
-
+The remainder block takes in 2 numbers, and divides left number by right number, and returns the remainder portion of the division.  I.e. (32/6 = 5 and 2/6 so the remainder block - 32/6 returns 2).
 ###Constrain
 ![](https://github.com/TripleSummoningTrapStart/BlocklyScratch/blob/master/resources/block-images/Math/Constrain.png)
 
-
+The constrain limits block limits a certain value (a variable) to only be allowed to be within in a set range that is determined by low and high values on block.
 ###Round
 ![](https://github.com/TripleSummoningTrapStart/BlocklyScratch/blob/master/resources/block-images/Math/round.png)
 
-
+The round block takes a given number and rounds it to the closest whole value, or the user can have the option to make it round up or down.
 ###Check Value Type
 ![](https://github.com/TripleSummoningTrapStart/BlocklyScratch/blob/master/resources/block-images/Math/check_value_type1.png)
 
-
-
+The generic Check Value Type Block (shown above) checks if the value (inside connection) is either even, odd, a prime number, a whole number, a positive number, or a negative number and returns whether it is "True" or "False"(left side connection).
 ![](https://github.com/TripleSummoningTrapStart/BlocklyScratch/blob/master/resources/block-images/Math/check_value_type2.png)
+
+A special case of check value type is the divisible by check.  In this case the user enters 2 numbers, and the program checks if the first number is divisible by the second number.  If it is the block outputs True, otherwise the block outputs False.
