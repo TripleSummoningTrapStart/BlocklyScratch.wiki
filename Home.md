@@ -1,6 +1,6 @@
 #**BlocklyScratch Wiki**
 
-BlocklyScratch is a program developed using Google's [Blockly](https://github.com/google/blockly) to implement [MIT's Scratch](https://scratch.mit.edu/) in an open source environment as part of a senior project at Kansas State University's CIS 642/643 courses.
+BlocklyScratch is a program developed using Google's [Blockly](https://developers.google.com/blockly/) to implement [MIT's Scratch](https://scratch.mit.edu/) in an open source environment as part of a senior project at Kansas State University's CIS 642/643 courses.
 
 Most of the added code for BlocklyScratch is added in the [resources](https://github.com/TripleSummoningTrapStart/BlocklyScratch/tree/master/resources/assets/js) folder of the project.  More information on different implementation aspects of BlocklyScratch can be found:
 * [Blocks](https://github.com/TripleSummoningTrapStart/BlocklyScratch/wiki/Blocks)
