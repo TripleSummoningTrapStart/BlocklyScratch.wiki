@@ -4,3 +4,4 @@ In addition to default blocks used in Blockly, BlocklyScratch has implemented th
 * [Math](https://github.com/TripleSummoningTrapStart/BlocklyScratch/wiki/Math)
 * [Events](https://github.com/TripleSummoningTrapStart/BlocklyScratch/wiki/Events)
 * [Motion](https://github.com/TripleSummoningTrapStart/BlocklyScratch/wiki/Motion)
+* [Pen](https://github.com/TripleSummoningTrapStart/BlocklyScratch/wiki/Pen)
