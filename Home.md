@@ -8,4 +8,4 @@ Most of the added code for BlocklyScratch is added in the [resources](https://gi
 * Sprite Interactions and SnapSVG
 * XML code download and upload
 * Interpreter Functions
-* Loop Functions
+* [Multiple Event Blocks](https://github.com/TripleSummoningTrapStart/BlocklyScratch/wiki/Multiple-Event-Blocks)
