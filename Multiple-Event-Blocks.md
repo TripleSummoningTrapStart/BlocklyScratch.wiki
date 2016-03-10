@@ -1,3 +1,3 @@
 # Handling Multiple Event Blocks
 
-In order to give the impression of asynchronously run code, code underneath each event block is parsed into a function and added to a queue. When the code is completely parsed and converted, each function in the queue is popped off and run. This functionality is used for [loops](https://github.com/TripleSummoningTrapStart/BlocklyScratch/wiki/Loop-Functions) as well.
+In order to give the impression of asynchronously run code, code underneath each event block is parsed into a function and added to a queue. When the code is completely parsed and converted, each function in the queue is popped off and run. This functionality is used for [loops](https://github.com/TripleSummoningTrapStart/BlocklyScratch/wiki/Loop-Functions), as well. The code for this is located in [general_functions.js](https://github.com/TripleSummoningTrapStart/BlocklyScratch/blob/master/resources/assets/js/general_functions.js).
