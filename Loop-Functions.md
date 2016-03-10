@@ -1,1 +1,3 @@
 # Loop Functions
+
+Each loop in BlocklyScratch is converted into a function and queued to simulate asynchronously run code. Like the [event blocks](https://github.com/TripleSummoningTrapStart/BlocklyScratch/wiki/Multiple-Event-Blocks) the loop functions are added to the same queue and run alternating to simulate asynchronous code. The code for this parsing is located in [loop_functions.js](https://github.com/TripleSummoningTrapStart/BlocklyScratch/blob/master/resources/assets/js/loop_functions.js). 
