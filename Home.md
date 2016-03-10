@@ -4,8 +4,7 @@ BlocklyScratch is a program developed using Google's [Blockly](https://developer
 
 Most of the added code for BlocklyScratch is added in the [resources](https://github.com/TripleSummoningTrapStart/BlocklyScratch/tree/master/resources/assets/js) folder of the project.  More information on different implementation aspects of BlocklyScratch can be found:
 * [Blocks](https://github.com/TripleSummoningTrapStart/BlocklyScratch/wiki/Blocks)
-* Code Parsing
 * Sprite Interactions and SnapSVG
 * XML code download and upload
 * Interpreter Functions
-* [Multiple Event Blocks](https://github.com/TripleSummoningTrapStart/BlocklyScratch/wiki/Multiple-Event-Blocks)
+* [Multiple Event Blocks and Code Parsing](https://github.com/TripleSummoningTrapStart/BlocklyScratch/wiki/Multiple-Event-Blocks)
