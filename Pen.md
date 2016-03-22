@@ -16,11 +16,11 @@ Values for the color and shade of the block are done using HSV values (hue, satu
 ### Pen Down Block
 ![](https://github.com/TripleSummoningTrapStart/BlocklyScratch/blob/master/resources/block-images/Pen/Down.PNG)
 
-The Pen Down block sets the pen down on the canvas, and allows for the ability to draw lines.
+The Pen Down block sets the pen down on the canvas, and allows for the ability to draw lines.  Any motion of the sprite following a Pen Down block will cause a line to be drawn, unless a Pen Up block is present.
 ### Pen Up Block
 ![](https://github.com/TripleSummoningTrapStart/BlocklyScratch/blob/master/resources/block-images/Pen/Up.PNG)
 
-The Pen Up Block takes the pen off of the canvas, any movement of the sprite following a Pen Up block will not be implemented 
+The Pen Up Block takes the pen off of the canvas, any movement of the sprite following a Pen Up block will not be implemented unless there is another Pen Down block somewhere following the Pen Up block.
 ##Pen Color Blocks
 ### Change Pen Colour Block
 ![](https://github.com/TripleSummoningTrapStart/BlocklyScratch/blob/master/resources/block-images/Pen/Change%20Colour.PNG)
