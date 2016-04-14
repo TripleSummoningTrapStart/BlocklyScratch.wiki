@@ -6,6 +6,6 @@ Most of the added code for BlocklyScratch is added in the [resources](https://gi
 * [Blocks](https://github.com/TripleSummoningTrapStart/BlocklyScratch/wiki/Blocks)
 * Sprite Interactions and SnapSVG
 * XML download and upload
-* Code download
+* [Code download](https://github.com/TripleSummoningTrapStart/BlocklyScratch/wiki/Code-Downloading)
 * Interpreter Functions
 * [Multiple Event Blocks and Code Parsing](https://github.com/TripleSummoningTrapStart/BlocklyScratch/wiki/Multiple-Event-Blocks)
