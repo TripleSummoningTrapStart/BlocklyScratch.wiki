@@ -9,8 +9,11 @@ Values for the color and shade of the block are done using HSV values (hue, satu
 ### Clear Block
 ![](https://github.com/TripleSummoningTrapStart/BlocklyScratch/blob/master/resources/block-images/Pen/Clear.PNG)
 
+The Clear Block will remove all SVG images added by any of the penblocks when the block is ran
 ### Stamp Block
 ![](https://github.com/TripleSummoningTrapStart/BlocklyScratch/blob/master/resources/block-images/Pen/Stamp.PNG)
+
+The Stamp Block will copy the sprite at its current location. This copy will not be able to be interactied with
 
 ##Blocks to Activate/Deactivate Pen
 ### Pen Down Block
