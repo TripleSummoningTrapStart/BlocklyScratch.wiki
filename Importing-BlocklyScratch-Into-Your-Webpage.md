@@ -1,13 +1,13 @@
 # Importing Workspace and Toolbox
 Add: 		
-   <script src="dependencies/d3/d3.js"></script>
-   <script src="dependencies/JS-Interpreter/acorn_interpreter.js"></script>
-   <script src="dependencies/string.min.js"></script>
-   <script src="resources/assets/js/loop_functions.js"></script>
-   <script src="resources/assets/js/workspace.js"></script>
-   <script src="resources/assets/js/interpreter_init.js"></script>
-   <script src="resources/assets/js/interpreter_functions.js"></script>
-   <script src="resources/assets/js/stage.js"></script>
+    <script src="dependencies/d3/d3.js"></script>
+    <script src="dependencies/JS-Interpreter/acorn_interpreter.js"></script>
+    <script src="dependencies/string.min.js"></script>
+    <script src="resources/assets/js/loop_functions.js"></script>
+    <script src="resources/assets/js/workspace.js"></script>
+    <script src="resources/assets/js/interpreter_init.js"></script>
+    <script src="resources/assets/js/interpreter_functions.js"></script>
+    <script src="resources/assets/js/stage.js"></script>
 
 to your HTML file, these are all the required dependencies of blockly scratch as well as the needed libraries.
 
