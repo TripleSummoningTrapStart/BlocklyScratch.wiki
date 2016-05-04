@@ -43,4 +43,45 @@ Example:
 ```
 
 Note: all three buttons do not need to be added
+
 # Importing SVG Areas
+This is very similar to importing the workspace and toolbox.
+
+Add:
+``` Javascript
+    <script src="dependencies/d3/d3.js"></script>
+    <script src="resources/assets/js/stage.js"></script>
+````
+to your HTML webpage. (These are already included above)
+
+You will need to create a div for the stage, small sprite area, and/or console.
+```HTML
+   <div id="stage"/>
+```
+
+## Inserting SVG Area
+To insert the SVG stage, give it the div id where it should be inserted:
+```JavaScript
+   SVGAreas.createSVGStage("stage");
+```
+
+## Inserting both SVG sprite area and console as tabbed areas
+To insert these two sections together as tabbed sections include the following and the div id:
+```JavaScript
+   SVGAreas.createTabSVGConsole("stage");
+```
+in your HTML file.
+
+## Inserting only SVG sprite area
+To only insert the SVG sprite area include:
+```JavaScript
+   SVGAreas.createSVGSprite("stage");
+```
+in your HTML file.
+
+## Inserting only console
+To only insert the console include:
+```JavaScript
+   SVGAreas.createConsole("stage");
+```
+in your HTML file.
