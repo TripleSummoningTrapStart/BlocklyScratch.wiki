@@ -32,5 +32,15 @@ From here the workspace can be added through the Blockspace object to add the wo
 
 This will add the block workspace and the toolbox to the divs defined above.
 
-If you want to run the block you have added to the workspace, you will need to add the Run, Step and Stop buttons to your webpage. This can be done through the CreateRunButton, CreateStepButton, 
+## Adding the Run, Step, and Stop buttons to your webpage
+If you want to run the block you have added to the workspace, you will need to add the Run, Step and Stop buttons to your webpage. This can be done through the CreateRunButton, CreateStepButton, and CreateStopButton functions of Blockspace. These functions require the div tag they will be added to.
+
+Example:
+``` Javascript
+    Blockspace.createRunButton("buttonDiv");
+    Blockspace.createStepButton("buttonDiv")
+    Blockspace.createStopButton("buttonDiv");
+```
+
+Note: all three buttons do not need to be added
 # Importing SVG Areas
