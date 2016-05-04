@@ -56,7 +56,8 @@ to your HTML webpage. (These are already included above)
 
 You will need to create a div for the stage, small sprite area, and/or console.
 ```HTML
-   <div id="stage"/>
+   <div id="stage">
+   </div>
 ```
 
 ## Inserting SVG Area
