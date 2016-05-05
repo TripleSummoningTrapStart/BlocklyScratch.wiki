@@ -48,7 +48,7 @@ The change pen shade block will change the pen color by a set amount.  Valid ran
 The set pen shade block sets the shade of the pen to a certian value, much like the change shade block, the program will update the number accordingly if it is above or below the valid range (0 to 1 value,  0 to 100 inputed into block).
 ##Pen Size Blocks
 ### Change Pen Size Block
-![]https://github.com/TripleSummoningTrapStart/BlocklyScratch/blob/master/resources/block-images/Pen/Change%20Size.PNG)
+![](https://github.com/TripleSummoningTrapStart/BlocklyScratch/blob/master/resources/block-images/Pen/Change%20Size.PNG)
 
 The change pen size block will change the size (thickness) of the pen as it draws lines accross the stage area.
 ### Set Pen Size Block
