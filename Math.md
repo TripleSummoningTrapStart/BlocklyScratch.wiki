@@ -1,5 +1,5 @@
 #Math
-The code to generate and call functions for math blocks can be found [blocks/math.js](https://github.com/TripleSummoningTrapStart/BlocklyScratch/blob/master/blockly/blocks/math.js) and [generators/jvascript/blocks/math.js](https://github.com/TripleSummoningTrapStart/BlocklyScratch/blob/master/blockly/generators/javascript/math.js).
+The code to generate and call functions for math blocks can be found at [blocks/math.js](https://github.com/TripleSummoningTrapStart/BlocklyScratch/blob/master/blockly/blocks/math.js) and [generators/jvascript/blocks/math.js](https://github.com/TripleSummoningTrapStart/BlocklyScratch/blob/master/blockly/generators/javascript/math.js).
 ##Values
 ###Number
 ![](https://github.com/TripleSummoningTrapStart/BlocklyScratch/blob/master/resources/block-images/Math/numbers.png)
