@@ -4,7 +4,7 @@ Pen blocks, here, are used to mimic the pen blocks in [Scratch](scratch.mit.edu)
 
 Values for the color and shade of the block are done using HSV values (hue, saturation, and value).  Change Color, or set Color changes the value of Hue.  Change/set Shade changes the value of Value.  Hue can have any value between 0 and 360.  Saturation and Value each have a valid range of 0 to 1 (decimal).  For the shade blocks, the valid range of values is 0 to 100, as the code transfers these values to decimal, by dividing the input by 100.  The code for changing (or setting) color/shade have built in checks to see if the values of Hue, Saturation, or Value are out of the valid range, and if they are, it adjusts the value appropriately to be within the valid range.
 
-The code to generate and call functions for pen blocks can be found [here](https://github.com/TripleSummoningTrapStart/BlocklyScratch/blob/master/blockly/blocks/pen.js) and [here](https://github.com/TripleSummoningTrapStart/BlocklyScratch/blob/master/blockly/generators/javascript/pen.js).
+The code to generate and call functions for pen blocks can be found at [blocks/pen.js](https://github.com/TripleSummoningTrapStart/BlocklyScratch/blob/master/blockly/blocks/pen.js) and [generators/javascript/pen.js](https://github.com/TripleSummoningTrapStart/BlocklyScratch/blob/master/blockly/generators/javascript/pen.js).
 
 
 ##General Pen Blocks
