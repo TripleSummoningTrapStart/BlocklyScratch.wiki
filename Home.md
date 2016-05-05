@@ -10,3 +10,4 @@ Most of the added code for BlocklyScratch is added in the [resources](https://gi
 * [Code download](https://github.com/TripleSummoningTrapStart/BlocklyScratch/wiki/Code-Downloading)
 * [Interpreter Functions](https://github.com/TripleSummoningTrapStart/BlocklyScratch/wiki/Interpreter-Functions)
 * [Multiple Event Blocks and Code Parsing](https://github.com/TripleSummoningTrapStart/BlocklyScratch/wiki/Multiple-Event-Blocks)
+* [Changes to Blockly Core](https://github.com/TripleSummoningTrapStart/BlocklyScratch/wiki/Changes-to-Blockly-Core)
