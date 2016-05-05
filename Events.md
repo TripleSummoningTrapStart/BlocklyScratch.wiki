@@ -1,5 +1,7 @@
 #Events
 The event blocks on BlocklyScratch mimic those found in [Scratch](https://scratch.mit.edu/).  An event block with no top connection and a curved top is considered to be a "hat" block.  Only blocks that are connected underneath a "hat" block in a program will be executed.   When they are executed depends on the particular event block and when it is activated.
+
+The code to generate and call functions for event blocks can be found [here](https://github.com/TripleSummoningTrapStart/BlocklyScratch/blob/master/blockly/blocks/events.js) and [here](https://github.com/TripleSummoningTrapStart/BlocklyScratch/blob/master/blockly/generators/javascript/events.js).
 ##When Clicked/Pressed Blocks
 ###When Run Clicked
 ![](https://github.com/TripleSummoningTrapStart/BlocklyScratch/blob/master/resources/block-images/Events/whenRunClicked.png)
