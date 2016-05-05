@@ -1,5 +1,7 @@
 #Motion Blocks
 Motion blocks are created to mimic those used in [Scratch](https://scratch.mit.edu/).  To implement the motion blocks the underlying program using matrix transforms on the spriteSVG to make it move to the appropriate locations in the sprite area (or outside it).  It also uses matrix transformations, to rotate, turn and point the sprite in the appropriate direction.
+
+The code to generate and call functions for event blocks can be found [blocks/motion.js](https://github.com/TripleSummoningTrapStart/BlocklyScratch/blob/master/blockly/blocks/motion.js) and [generators/jvascript/blocks/motion.js](https://github.com/TripleSummoningTrapStart/BlocklyScratch/blob/master/blockly/generators/javascript/motion.js).
 ##Move Steps Block
 ![](https://github.com/TripleSummoningTrapStart/BlocklyScratch/blob/master/resources/block-images/Motion/MoveXSteps.png)
 
