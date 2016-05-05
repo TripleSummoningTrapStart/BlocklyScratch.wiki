@@ -1,4 +1,3 @@
-Page Currently in Development.
 # Pen Blocks
 
 Pen blocks, here, are used to mimic the pen blocks in [Scratch](scratch.mit.edu). These are used to draw on the sprite area.  When the pen is down, any movement to the sprite (who has it's pen down), will cause a line to be drawn on the screen.  The default values for the line include the color being 196, the thickness of pen being 4, and the shade being 0.937.  
@@ -28,22 +27,28 @@ The Pen Up Block takes the pen off of the canvas, any movement of the sprite fol
 ### Change Pen Colour Block
 ![](https://github.com/TripleSummoningTrapStart/BlocklyScratch/blob/master/resources/block-images/Pen/Change%20Colour.PNG)
 
-### Set Pen Colour Block - With Colour
+The change pen colour block will change the pen color by a set amount.  Valid ranges for the Pen colour range are from 0 to 360.  If the pen color goes below 0, the direction of color change will become positive, and the pen colour will be multiplied by -1.  If the pen color goes above 360, the direction of color change will become negative and the pen colour will be set to pencoloour -2*(pen colour - 360).
 ![](https://github.com/TripleSummoningTrapStart/BlocklyScratch/blob/master/resources/block-images/Pen/Set%20Colour%20-%20Options.PNG)
 
 ### Set Pen Colour Block - With Number
-![](https://github.com/TripleSummoningTrapStart/BlocklyScratch/blob/master/resources/block-images/Pen/Set%20Colour.PNG)
+![](https://github.com/TripleSummoningTrapStart/BlocklyScratch/blob/master/resources/block-images/Pen/Set%20Colour.PNG)u
 
+The set pen colour block sets the color of the pen to a given numeric value, much like the change colour by block, the program will update the number accordingly if it is above or below the valid range (0 to 360).
 ##Pen Shade Blocks
 ### Change Pen Shade Block
 ![](https://github.com/TripleSummoningTrapStart/BlocklyScratch/blob/master/resources/block-images/Pen/Change%20Shade.PNG)
 
+The change pen shade block will change the pen color by a set amount.  Valid ranges for the Pen shade range are from 0 to 1. Valid values for entering into pen shade block are 0 to 100, the program then trasnlates that to true shade color by dividing it by 100 beofre updating shade value similar to how color is updated.  If the pen color goes below 0, the direction of color change will become positive, and the pen shade will be multiplied by -1.  If the pen color goes above 1, the direction of color change will become negative and the pen shade will be set to penshade -2*(penshade - 1).
 ### Set Pen Shade Block
 ![](https://github.com/TripleSummoningTrapStart/BlocklyScratch/blob/master/resources/block-images/Pen/Set%20Shade.PNG)
 
+The set pen shade block sets the shade of the pen to a certian value, much like the change shade block, the program will update the number accordingly if it is above or below the valid range (0 to 1 value,  0 to 100 inputed into block).
 ##Pen Size Blocks
 ### Change Pen Size Block
-![](https://github.com/TripleSummoningTrapStart/BlocklyScratch/blob/master/resources/block-images/Pen/Change%20Size.PNG)
+![]https://github.com/TripleSummoningTrapStart/BlocklyScratch/blob/master/resources/block-images/Pen/Change%20Size.PNG)
 
+The change pen size block will change the size (thickness) of the pen as it draws lines accross the stage area.
 ### Set Pen Size Block
 ![](https://github.com/TripleSummoningTrapStart/BlocklyScratch/blob/master/resources/block-images/Pen/Set%20Size.PNG)
+
+The set pen size blocks sets the size(thickness) of to the given value provided.  
