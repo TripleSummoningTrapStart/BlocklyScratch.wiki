@@ -6,7 +6,7 @@ events.js
 pen.js
 motion.js
 
-##3Blockly/Generators
+##Blockly/Generators
 BlocklyScratch add the following blocks to the blockly/generators folder:
 events.js
 pen.js
